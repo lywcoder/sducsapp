@@ -1,0 +1,8 @@
+学生实验/
+*.docx
+*.pdf
+*.zip
+*.7z
+实验三/.venv/
+*.jpg
+*.exe
